@@ -1,0 +1,27 @@
+# One row per programme item of FoCAS. Read by tools/import_items.py. edition: the year (2010b = the second edition of 2010).
+edition	kind	title	people	source
+2013	paper	Continuous Adaptation for Collaborating Adaptive Systems	Vivek Nallur#27/7475;Hui Song#51/1785;Siobhan Clarke#c/SClarke	https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf
+2013	paper	Can Adaptability be Measured? Yes, it's Entropy!!	Rupert Regier#	https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf
+2013	paper	The Sociopsychological Ergonomy of the Collective Awareness Platforms (CAPs)	Andrea Guazzini#07/1318	https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf
+2013	paper	Human-machine Coexistence in Groups	George Kampis#;Paul Lukowicz#l/PaulLukowicz;Stuart Anderson#	https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf
+2013	paper	Morphogenetic Multi-robot Pattern Formation Using Hierarchical Gene Regulatory Networks	Yaochu Jin#j/YaochuJin;Hyondong Oh#	https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf
+2013	paper	A Quantitative Approach to the Design and Analysis of Collective Adaptive Systems	Rocco De Nicola#n/RDNicola;Nicolas Gast#64/4367;Stephen Gilmore#g/StephenGilmore;Jane Hillston#h/JaneHillston;Mieke Massink#79/1724;Mirco Tribastone#71/5436	https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf
+2013	paper	A Unified Framework for Collective Adaptive Systems	Emma Hart#95/3951;Jeremy Pitt#p/JeremyVPitt;Ulle Endriss#	https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf
+2013	paper	Towards Hybrid and Diversity-Aware Collective Adaptive Systems	Fausto Giunchiglia#;Vincenzo Maltese#;Stuart Anderson#;Daniele Miorandi#	https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf
+2013	invited	The Science Cafe Method for Crowdsourcing and Public Engagement	Franco Bagnoli#31/4413;Giovanna Pacini#30/11032	https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf
+2014	paper	Building Blocks for Aggregate Programming of Self-Organising Applications	Jacob Beal#42/1953;Mirko Viroli#v/MirkoViroli	dblp:conf/saso/BealV14a
+2014	paper	Enabling Self-Expression: The Use of Roles to Dynamically Change Adaptation Patterns	Mariachiara Puviani#01/638;Giacomo Cabri#51/5960;Letizia Leonardi#10/6872	dblp:conf/saso/PuvianiCL14
+2014	paper	A Goal Model for Collective Adaptive Systems	Antonio Bucchiarone#78/616;Claudio Antares Mezzina#73/7078;Heorhi Raik#42/7526	dblp:conf/saso/BucchiaroneMR14
+2014	paper	A Perspective on Defining the Collective Adaptive Systems Problem	Niranjan Suri#72/2035;Andrew C. Scott#s/AndrewScott	dblp:conf/saso/SuriS14
+2014	paper	Data Verification for Collective Adaptive Systems: Spatial Model-Checking of Vehicle Location Data	Vincenzo Ciancia#50/1930;Stephen Gilmore#g/StephenGilmore;Diego Latella#90/2520;Michele Loreti#l/MicheleLoreti;Mieke Massink#79/1724	dblp:conf/saso/CianciaGLLM14
+2014	paper	On Intention-Propagation-Based Prediction in Autonomously Self-Adapting Navigation	László Z. Varga#17/2146	dblp:conf/saso/Varga14
+2014	paper	Towards a Real-World Simulator for Collaborative Distributed Learning in the Scenario of Urban Mobility	Andreas Poxrucker#151/0221;Gernot Bahle#59/8816;Paul Lukowicz#l/PaulLukowicz	dblp:conf/saso/PoxruckerBL14
+2014	paper	Modelling Residential Smart Energy Schemes	Vashti Galpin#g/VashtiCGalpin	dblp:conf/saso/Galpin14
+2014	paper	Social Adaptation of Robots for Modulating Self-Organization in Animal Societies	Payam Zahadat#70/8556;Michael Bodi#49/8336;Ziad Salem#19/8782;Frank Bonnet#160/0929;Marcelo Elias de Oliveira#134/7893;Francesco Mondada#65/3106;Karlo Griparic#124/0536;Tomislav Haus#53/9968;Stjepan Bogdan#73/5369;Rob Mills#96/1750;Pedro Mariano#49/6567;Luís Correia#65/6156;Olga Kernbach#46/10408;Serge Kernbach#97/7086;Thomas Schmickl#60/3313	dblp:conf/saso/ZahadatBSBOMGHB14
+2014	paper	"On the ""Local-to-Global"" Issue in Self-Organisation: Chemical Reactions with Custom Kinetic Rates"	Stefano Mariani#65/964-1	dblp:conf/saso/Mariani14
+2014	paper	Scalability Issues of Firefly-Based Self-Synchronization in Collective Adaptive Systems	Iva Bojic#05/8244;Tomislav Lipic#93/9529;Mario Kusek#97/3388	dblp:conf/saso/BojicLK14
+2015	paper	Recoverable DTN Routing Based on a Relay of Cyclic Message-Ferries on a MSQ Network	Yukio Hayashi#44/1411	dblp:conf/saso/Hayashi15
+2015	paper	An Approach for Collective Adaptation in Socio-Technical Systems	Antonio Bucchiarone#78/616;Naranker Dulay#70/3064;Anna Lavygina#151/0245;Annapaola Marconi#84/4043;Heorhi Raik#42/7526;Alessandra Russo#79/683	dblp:conf/saso/BucchiaroneDLMR15
+2015	paper	Rule Conflicts in Holonic Institutions	Jie Jiang#32/7018;Jeremy Pitt#p/JeremyVPitt;Ada Diaconescu#75/1461	dblp:conf/saso/JiangPD15
+2015	paper	Analyzing Resilience Properties of Different Topologies of Collective Adaptive Systems	Thomas J. Glazier#162/1443;Javier Cámara#13/2872;Bradley R. Schmerl#15/3453;David Garlan#01/2201	dblp:conf/saso/GlazierCSG15
+2015	paper	Advanced Manufacturing: An Industrial Application for Collective Adaptive Systems	David Sanderson#30/10715;Nikolas Antzoulatos#153/8416;Jack C. Chaplin#116/5307;Dídac Busquets#97/2575;Jeremy Pitt#p/JeremyVPitt;Carl German#170/3611;Alan Norbury#170/3727;Emma Kelly#170/3708;Svetan M. Ratchev#80/33	dblp:conf/saso/SandersonACBPGN15

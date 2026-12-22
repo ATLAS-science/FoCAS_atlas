@@ -1,0 +1,13 @@
+# FoCAS 2013 (1st FoCAS), held with ECAL 2013
+# source: https://pages.dmi.unict.it/ecal2013/ECAL2013-program.pdf (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Continuous Adaptation for Collaborating Adaptive Systems | Vivek Nallur {Vivek Nallur Dblpchxhehf}; Hui Song {Hui Song Dblpfbxbhif}; Siobhan Clarke {Siobhan Clarke Dblpcxsclarke}
+Can Adaptability be Measured? Yes, it's Entropy!! | Rupert Regier
+The Sociopsychological Ergonomy of the Collective Awareness Platforms (CAPs) | Andrea Guazzini {Andrea Guazzini Dblpahxbdbi}
+Human-machine Coexistence in Groups | George Kampis; Paul Lukowicz {Paul Lukowicz Dblplxpaullukowicz}; Stuart Anderson
+Morphogenetic Multi-robot Pattern Formation Using Hierarchical Gene Regulatory Networks | Yaochu Jin {Yaochu Jin Dblpjxyaochujin}; Hyondong Oh
+A Quantitative Approach to the Design and Analysis of Collective Adaptive Systems | Rocco De Nicola {Rocco De Nicola Dblpnxrdnicola}; Nicolas Gast {Nicolas Gast Dblpgexedgh}; Stephen Gilmore {Stephen Gilmore Dblpgxstephengilmore}; Jane Hillston {Jane Hillston Dblphxjanehillston}; Mieke Massink {Mieke Massink Dblphjxbhce}; Mirco Tribastone {Mirco Tribastone Dblphbxfedg}
+A Unified Framework for Collective Adaptive Systems | Emma Hart {Emma Hart Dblpjfxdjfb}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Ulle Endriss
+Towards Hybrid and Diversity-Aware Collective Adaptive Systems | Fausto Giunchiglia; Vincenzo Maltese; Stuart Anderson; Daniele Miorandi
+@invited The Science Cafe Method for Crowdsourcing and Public Engagement | Franco Bagnoli {Franco Bagnoli Dblpdbxeebd}; Giovanna Pacini {Giovanna Pacini Dblpdaxbbadc}

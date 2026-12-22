@@ -1,0 +1,9 @@
+# FoCAS 2015 (3rd FoCAS), held with SASO 2015
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Recoverable DTN Routing Based on a Relay of Cyclic Message-Ferries on a MSQ Network | Yukio Hayashi {Yukio Hayashi Dblpeexbebb}
+An Approach for Collective Adaptation in Socio-Technical Systems | Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}; Naranker Dulay {Naranker Dulay Dblphaxdage}; Anna Lavygina {Anna Lavygina Dblpbfbxacef}; Annapaola Marconi {Annapaola Marconi Dblpiexeaed}; Heorhi Raik {Heorhi Raik Dblpecxhfcg}; Alessandra Russo {Alessandra Russo Dblphjxgid}
+Rule Conflicts in Holonic Institutions | Jie Jiang {Jie Jiang Dblpdcxhabi}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Analyzing Resilience Properties of Different Topologies of Collective Adaptive Systems | Thomas J. Glazier {Thomas J. Glazier Dblpbgcxbeed}; Javier Cámara {Javier Cámara Dblpbdxcihc}; Bradley R. Schmerl {Bradley R. Schmerl Dblpbfxdefd}; David Garlan {David Garlan Dblpabxccab}
+Advanced Manufacturing: An Industrial Application for Collective Adaptive Systems | David Sanderson {David Sanderson Dblpdaxbahbf}; Nikolas Antzoulatos {Nikolas Antzoulatos Dblpbfdxiebg}; Jack C. Chaplin {Jack C. Chaplin Dblpbbgxfdah}; Dídac Busquets {Dídac Busquets Dblpjhxcfhf}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Carl German {Carl German Dblpbhaxdgbb}; Alan Norbury {Alan Norbury Dblpbhaxdhch}; Emma Kelly {Emma Kelly Dblpbhaxdhai}; Svetan M. Ratchev {Svetan M. Ratchev Dblpiaxdd}

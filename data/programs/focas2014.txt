@@ -1,0 +1,15 @@
+# FoCAS 2014 (2nd FoCAS), held with SASO 2014
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Building Blocks for Aggregate Programming of Self-Organising Applications | Jacob Beal {Jacob Beal Dblpecxbjfd}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+Enabling Self-Expression: The Use of Roles to Dynamically Change Adaptation Patterns | Mariachiara Puviani {Mariachiara Puviani Dblpabxgdi}; Giacomo Cabri {Giacomo Cabri Dblpfbxfjga}; Letizia Leonardi {Letizia Leonardi Dblpbaxgihc}
+A Goal Model for Collective Adaptive Systems | Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}; Claudio Antares Mezzina {Claudio Antares Mezzina Dblphdxhahi}; Heorhi Raik {Heorhi Raik Dblpecxhfcg}
+A Perspective on Defining the Collective Adaptive Systems Problem | Niranjan Suri {Niranjan Suri Dblphcxcadf}; Andrew C. Scott {Andrew C. Scott Dblpsxandrewscott}
+Data Verification for Collective Adaptive Systems: Spatial Model-Checking of Vehicle Location Data | Vincenzo Ciancia {Vincenzo Ciancia Dblpfaxbjda}; Stephen Gilmore {Stephen Gilmore Dblpgxstephengilmore}; Diego Latella {Diego Latella Dblpjaxcfca}; Michele Loreti {Michele Loreti Dblplxmicheleloreti}; Mieke Massink {Mieke Massink Dblphjxbhce}
+On Intention-Propagation-Based Prediction in Autonomously Self-Adapting Navigation | László Z. Varga {László Z. Varga Dblpbhxcbeg}
+Towards a Real-World Simulator for Collaborative Distributed Learning in the Scenario of Urban Mobility | Andreas Poxrucker {Andreas Poxrucker Dblpbfbxaccb}; Gernot Bahle {Gernot Bahle Dblpfjxiibg}; Paul Lukowicz {Paul Lukowicz Dblplxpaullukowicz}
+Modelling Residential Smart Energy Schemes | Vashti Galpin {Vashti Galpin Dblpgxvashticgalpin}
+Social Adaptation of Robots for Modulating Self-Organization in Animal Societies | Payam Zahadat {Payam Zahadat Dblphaxiffg}; Michael Bodi {Michael Bodi Dblpejxiddg}; Ziad Salem {Ziad Salem Dblpbjxihic}; Frank Bonnet {Frank Bonnet Dblpbgaxajcj}; Marcelo Elias de Oliveira {Marcelo Elias de Oliveira Dblpbdexhijd}; Francesco Mondada {Francesco Mondada Dblpgfxdbag}; Karlo Griparic {Karlo Griparic Dblpbcexafdg}; Tomislav Haus {Tomislav Haus Dblpfdxjjgi}; Stjepan Bogdan {Stjepan Bogdan Dblphdxfdgj}; Rob Mills {Rob Mills Dblpjgxbhfa}; Pedro Mariano {Pedro Mariano Dblpejxgfgh}; Luís Correia {Luís Correia Dblpgfxgbfg}; Olga Kernbach {Olga Kernbach Dblpegxbaeai}; Serge Kernbach {Serge Kernbach Dblpjhxhaig}; Thomas Schmickl {Thomas Schmickl Dblpgaxddbd}
+On the "Local-to-Global" Issue in Self-Organisation: Chemical Reactions with Custom Kinetic Rates | Stefano Mariani {Stefano Mariani Dblpgfxjgeyb}
+Scalability Issues of Firefly-Based Self-Synchronization in Collective Adaptive Systems | Iva Bojic {Iva Bojic Dblpafxicee}; Tomislav Lipic {Tomislav Lipic Dblpjdxjfcj}; Mario Kusek {Mario Kusek Dblpjhxddii}
