@@ -1,0 +1,21 @@
+# Settings of the FoCAS atlas. Read by tools/build_atlas.py.
+id: focas
+short: "FoCAS"
+name: "International Workshop on Fundamentals of Collective Adaptive Systems"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/FoCAS_atlas
+site: https://zebozebo702.github.io/FoCAS_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at the International Workshop on Fundamentals of Collective Adaptive Systems (FoCAS):
+  a workshop on large groups of people, robots and programs that adapt together. It began in 2013 with the European Conference on Artificial Life (ECAL) in Taormina and met with SASO in 2014 and 2015.
+  It has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the publishers' records.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the keynotes, sessions and session chairs of 2014 and 2015.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

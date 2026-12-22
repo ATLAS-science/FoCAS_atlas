@@ -1,0 +1,5 @@
+# One row per edition of FoCAS. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2013	1	ecal	September 2, 2013	Taormina, Italy	https://apice.unibo.it/xwiki/bin/view/Event/FoCas2013
+2	2014	2	saso	September 8, 2014	London, United Kingdom	https://ieeexplore.ieee.org/xpl/conhome/7055964/proceeding
+3	2015	3	saso	September 21, 2015	Cambridge, MA, USA	https://ieeexplore.ieee.org/xpl/conhome/7264388/proceeding
