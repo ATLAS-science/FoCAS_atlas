@@ -1,26 +1,26 @@
-edition,year,kind,title,people,session,programme
-1,2013,paper,Continuous Adaptation for Collaborating Adaptive Systems,Vivek Nallur; Hui Song; Siobhan Clarke,,focas2013.txt
-1,2013,paper,"Can Adaptability be Measured? Yes, it's Entropy!!",Rupert Regier,,focas2013.txt
-1,2013,paper,The Sociopsychological Ergonomy of the Collective Awareness Platforms (CAPs),Andrea Guazzini,,focas2013.txt
-1,2013,paper,Human-machine Coexistence in Groups,George Kampis; Paul Lukowicz; Stuart Anderson,,focas2013.txt
-1,2013,paper,Morphogenetic Multi-robot Pattern Formation Using Hierarchical Gene Regulatory Networks,Yaochu Jin; Hyondong Oh,,focas2013.txt
-1,2013,paper,A Quantitative Approach to the Design and Analysis of Collective Adaptive Systems,Rocco De Nicola; Nicolas Gast; Stephen Gilmore; Jane Hillston; Mieke Massink; Mirco Tribastone,,focas2013.txt
-1,2013,paper,A Unified Framework for Collective Adaptive Systems,Emma Hart; Jeremy Pitt; Ulle Endriss,,focas2013.txt
-1,2013,paper,Towards Hybrid and Diversity-Aware Collective Adaptive Systems,Fausto Giunchiglia; Vincenzo Maltese; Stuart Anderson; Daniele Miorandi,,focas2013.txt
-1,2013,invited,The Science Cafe Method for Crowdsourcing and Public Engagement,Franco Bagnoli; Giovanna Pacini,,focas2013.txt
-2,2014,paper,Building Blocks for Aggregate Programming of Self-Organising Applications,Jacob Beal; Mirko Viroli,,focas2014.txt
-2,2014,paper,Enabling Self-Expression: The Use of Roles to Dynamically Change Adaptation Patterns,Mariachiara Puviani; Giacomo Cabri; Letizia Leonardi,,focas2014.txt
-2,2014,paper,A Goal Model for Collective Adaptive Systems,Antonio Bucchiarone; Claudio Antares Mezzina; Heorhi Raik,,focas2014.txt
-2,2014,paper,A Perspective on Defining the Collective Adaptive Systems Problem,Niranjan Suri; Andrew C. Scott,,focas2014.txt
-2,2014,paper,Data Verification for Collective Adaptive Systems: Spatial Model-Checking of Vehicle Location Data,Vincenzo Ciancia; Stephen Gilmore; Diego Latella; Michele Loreti; Mieke Massink,,focas2014.txt
-2,2014,paper,On Intention-Propagation-Based Prediction in Autonomously Self-Adapting Navigation,László Z. Varga,,focas2014.txt
-2,2014,paper,Towards a Real-World Simulator for Collaborative Distributed Learning in the Scenario of Urban Mobility,Andreas Poxrucker; Gernot Bahle; Paul Lukowicz,,focas2014.txt
-2,2014,paper,Modelling Residential Smart Energy Schemes,Vashti Galpin,,focas2014.txt
-2,2014,paper,Social Adaptation of Robots for Modulating Self-Organization in Animal Societies,Payam Zahadat; Michael Bodi; Ziad Salem; Frank Bonnet; Marcelo Elias de Oliveira; Francesco Mondada; Karlo Griparic; Tomislav Haus; Stjepan Bogdan; Rob Mills; Pedro Mariano; Luís Correia; Olga Kernbach; Serge Kernbach; Thomas Schmickl,,focas2014.txt
-2,2014,paper,"On the ""Local-to-Global"" Issue in Self-Organisation: Chemical Reactions with Custom Kinetic Rates",Stefano Mariani,,focas2014.txt
-2,2014,paper,Scalability Issues of Firefly-Based Self-Synchronization in Collective Adaptive Systems,Iva Bojic; Tomislav Lipic; Mario Kusek,,focas2014.txt
-3,2015,paper,Recoverable DTN Routing Based on a Relay of Cyclic Message-Ferries on a MSQ Network,Yukio Hayashi,,focas2015.txt
-3,2015,paper,An Approach for Collective Adaptation in Socio-Technical Systems,Antonio Bucchiarone; Naranker Dulay; Anna Lavygina; Annapaola Marconi; Heorhi Raik; Alessandra Russo,,focas2015.txt
-3,2015,paper,Rule Conflicts in Holonic Institutions,Jie Jiang; Jeremy Pitt; Ada Diaconescu,,focas2015.txt
-3,2015,paper,Analyzing Resilience Properties of Different Topologies of Collective Adaptive Systems,Thomas J. Glazier; Javier Cámara; Bradley R. Schmerl; David Garlan,,focas2015.txt
-3,2015,paper,Advanced Manufacturing: An Industrial Application for Collective Adaptive Systems,David Sanderson; Nikolas Antzoulatos; Jack C. Chaplin; Dídac Busquets; Jeremy Pitt; Carl German; Alan Norbury; Emma Kelly; Svetan M. Ratchev,,focas2015.txt
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Continuous Adaptation for Collaborating Adaptive Systems,Vivek Nallur; Hui Song; Siobhan Clarke,,,focas2013.txt
+1,2013,paper,"Can Adaptability be Measured? Yes, it's Entropy!!",Rupert Regier,,,focas2013.txt
+1,2013,paper,The Sociopsychological Ergonomy of the Collective Awareness Platforms (CAPs),Andrea Guazzini,,,focas2013.txt
+1,2013,paper,Human-machine Coexistence in Groups,George Kampis; Paul Lukowicz; Stuart Anderson,,,focas2013.txt
+1,2013,paper,Morphogenetic Multi-robot Pattern Formation Using Hierarchical Gene Regulatory Networks,Yaochu Jin; Hyondong Oh,,,focas2013.txt
+1,2013,paper,A Quantitative Approach to the Design and Analysis of Collective Adaptive Systems,Rocco De Nicola; Nicolas Gast; Stephen Gilmore; Jane Hillston; Mieke Massink; Mirco Tribastone,,,focas2013.txt
+1,2013,paper,A Unified Framework for Collective Adaptive Systems,Emma Hart; Jeremy Pitt; Ulle Endriss,,,focas2013.txt
+1,2013,paper,Towards Hybrid and Diversity-Aware Collective Adaptive Systems,Fausto Giunchiglia; Vincenzo Maltese; Stuart Anderson; Daniele Miorandi,,,focas2013.txt
+1,2013,invited,The Science Cafe Method for Crowdsourcing and Public Engagement,Franco Bagnoli; Giovanna Pacini,,,focas2013.txt
+2,2014,paper,Building Blocks for Aggregate Programming of Self-Organising Applications,Jacob Beal; Mirko Viroli,,,focas2014.txt
+2,2014,paper,Enabling Self-Expression: The Use of Roles to Dynamically Change Adaptation Patterns,Mariachiara Puviani; Giacomo Cabri; Letizia Leonardi,,,focas2014.txt
+2,2014,paper,A Goal Model for Collective Adaptive Systems,Antonio Bucchiarone; Claudio Antares Mezzina; Heorhi Raik,,,focas2014.txt
+2,2014,paper,A Perspective on Defining the Collective Adaptive Systems Problem,Niranjan Suri; Andrew C. Scott,,,focas2014.txt
+2,2014,paper,Data Verification for Collective Adaptive Systems: Spatial Model-Checking of Vehicle Location Data,Vincenzo Ciancia; Stephen Gilmore; Diego Latella; Michele Loreti; Mieke Massink,,,focas2014.txt
+2,2014,paper,On Intention-Propagation-Based Prediction in Autonomously Self-Adapting Navigation,László Z. Varga,,,focas2014.txt
+2,2014,paper,Towards a Real-World Simulator for Collaborative Distributed Learning in the Scenario of Urban Mobility,Andreas Poxrucker; Gernot Bahle; Paul Lukowicz,,,focas2014.txt
+2,2014,paper,Modelling Residential Smart Energy Schemes,Vashti Galpin,,,focas2014.txt
+2,2014,paper,Social Adaptation of Robots for Modulating Self-Organization in Animal Societies,Payam Zahadat; Michael Bodi; Ziad Salem; Frank Bonnet; Marcelo Elias de Oliveira; Francesco Mondada; Karlo Griparic; Tomislav Haus; Stjepan Bogdan; Rob Mills; Pedro Mariano; Luís Correia; Olga Kernbach; Serge Kernbach; Thomas Schmickl,,,focas2014.txt
+2,2014,paper,"On the ""Local-to-Global"" Issue in Self-Organisation: Chemical Reactions with Custom Kinetic Rates",Stefano Mariani,,,focas2014.txt
+2,2014,paper,Scalability Issues of Firefly-Based Self-Synchronization in Collective Adaptive Systems,Iva Bojic; Tomislav Lipic; Mario Kusek,,,focas2014.txt
+3,2015,paper,Recoverable DTN Routing Based on a Relay of Cyclic Message-Ferries on a MSQ Network,Yukio Hayashi,,,focas2015.txt
+3,2015,paper,An Approach for Collective Adaptation in Socio-Technical Systems,Antonio Bucchiarone; Naranker Dulay; Anna Lavygina; Annapaola Marconi; Heorhi Raik; Alessandra Russo,,,focas2015.txt
+3,2015,paper,Rule Conflicts in Holonic Institutions,Jie Jiang; Jeremy Pitt; Ada Diaconescu,,,focas2015.txt
+3,2015,paper,Analyzing Resilience Properties of Different Topologies of Collective Adaptive Systems,Thomas J. Glazier; Javier Cámara; Bradley R. Schmerl; David Garlan,,,focas2015.txt
+3,2015,paper,Advanced Manufacturing: An Industrial Application for Collective Adaptive Systems,David Sanderson; Nikolas Antzoulatos; Jack C. Chaplin; Dídac Busquets; Jeremy Pitt; Carl German; Alan Norbury; Emma Kelly; Svetan M. Ratchev,,,focas2015.txt
