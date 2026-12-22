@@ -3,8 +3,8 @@ id: focas
 short: "FoCAS"
 name: "International Workshop on Fundamentals of Collective Adaptive Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/FoCAS_atlas
-site: https://zebozebo702.github.io/FoCAS_atlas/
+repo: https://github.com/ATLAS-science/FoCAS_atlas
+site: https://atlas-science.github.io/FoCAS_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at the International Workshop on Fundamentals of Collective Adaptive Systems (FoCAS):
   a workshop on large groups of people, robots and programs that adapt together. It began in 2013 with the European Conference on Artificial Life (ECAL) in Taormina and met with SASO in 2014 and 2015.

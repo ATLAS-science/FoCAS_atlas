@@ -1,6 +1,6 @@
 # FoCAS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/FoCAS_atlas/**
+**Open the atlas: https://atlas-science.github.io/FoCAS_atlas/**
 
 A map of the people of **the International Workshop on Fundamentals of Collective Adaptive Systems (FoCAS)**: a workshop on large groups of people, robots and programs that adapt together.
 
